@@ -1,13 +1,9 @@
-# Olá, sou Jhow! 🌅
-👨‍💻 Desenvolvedor focado na criação de landing pages otimizadas e responsivas.
+# 👋 Hello, I'm an Aspiring Automation Developer!
 
-## 🛠️ Habilidades
-- **Frontend**: HTML5, CSS3, JavaScript, TailwindCSS, Bootstrap.
-
-- 🎨 Design responsivo e interfaces limpas.
-- 🛠️ Tecnologias: HTML, CSS, JavaScript (e frameworks que você usa, se aplicável).
-- 👨‍💻 System Analysis student
-
-![HTML](https://img.shields.io/badge/HTML-orange)
-![CSS](https://img.shields.io/badge/CSS-blue)
-
+### 🛠️ Skills & Technologies
+- ⚙️ n8n – Workflow Automation
+- 📧 Email Automation & Scheduling
+- 🔗 Webhooks
+- 🔌 API Integration (Learning)
+- 🧠 Workflow Logic & Conditional Operations (IF)
+- 💻 Node.js – Learning
