@@ -1,4 +1,4 @@
-# 👋 Hello, I'm an Aspiring Automation Developer!
+# Aspiring Automation Developer!
 
 ### 🛠️ Skills & Technologies
 - ⚙️ n8n – Workflow Automation
